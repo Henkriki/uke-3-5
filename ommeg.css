@@ -1,0 +1,230 @@
+body{
+    background-color: #b9addc;
+    margin: 0;
+    font-family: "heebo light";
+    
+    
+}
+body h3{
+    font-family: "bebas neue";
+    font-size: xx-large;
+}
+
+.nav{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: "heebo light";
+    padding: 4px;
+    /* transition: 0.8s; */
+    min-height: 40px;
+   
+    
+}
+.dsfunk{
+display: inline-block;
+height: 500px;
+object-fit: contain;
+margin: 200px;
+cursor: pointer;
+transition: ease 0.6s;
+padding: 1px;
+   
+
+}
+.dsfunk:hover{
+    background-color: black;
+    filter: brightness(1.2);
+}
+
+.tekst1{
+    display: inline-block;
+    margin-top: -600px;
+    margin-left: 700px;
+    padding: 1px;
+
+    width: 45%;
+  
+     vertical-align: top;
+}
+
+.tekst1:hover{
+    background-color:#b9addc;
+    filter: brightness(1.2);
+}
+
+
+.bildetekst{
+display: inline-block;
+height: 300px;
+object-fit: contain;
+margin: 50px;
+cursor: pointer;
+transition: ease 0.6s;
+vertical-align: top;
+
+
+}
+
+.bildetekst2{
+display: inline-block;
+height: 300px;
+object-fit: contain;
+margin: 50px;
+cursor: pointer;
+transition: ease 0.6s;
+vertical-align: top;
+}
+
+.henriktekst{
+display: inline-block;
+width: 250px; 
+margin-left: 10px;
+vertical-align: top;
+padding: 10px;
+
+border: solid black;
+}
+.henrik{
+
+height: 350px;
+
+}
+
+.henrik:hover{
+    background-color:#b9addc;
+    filter: brightness(1.2);
+    border: solid black;
+    transition: ease-in 0.1s;
+}
+
+
+
+/*for å fjerne linje til navigasjon bar*/
+.nav a{
+    text-decoration: none;
+    color: white;
+
+}
+
+/*lei 1 er navigasjon bar*/
+
+.lei1 a{
+background-color: aliceblue;
+color: rgb(0, 0, 0);
+border-radius: 5%;
+padding: 4px 10px;
+border: solid 2px;
+border-radius: 20px;
+transition: 0.4s ease;
+}
+.lei1 a:hover{
+background-color: rgb(18, 241, 241);
+padding: 10px;
+border: 2px solid black;
+}
+
+
+ /* dette er design til knapp funskjonen som ligger inne på kontakt info og myer er kontakt info*/
+ .fa-regular{
+    margin: 3px;
+    font-size: 10px;
+}
+.fa-user{
+    display: inline-block;
+    width: 10px;
+    
+    vertical-align: middle;
+}
+
+ #name{
+    
+    display: flex;
+}
+#email{
+    
+    display: flex;
+}
+#message{
+    
+    display: flex;
+}
+#subject{
+    
+    display: flex;
+}
+.tekst{
+   display: flex;
+
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+
+    background-color: white;
+    padding: 100px;
+}
+button:active {
+    opacity: 0.8;
+
+
+}
+button {
+    background-image: linear-gradient();
+    border-radius: 30px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+    color: #000000;
+    cursor: pointer;
+    padding: 20px 40px;
+    margin-top: 10px;
+
+}
+
+.modal{
+    background-color: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: 0.8s ease-in;
+    z-index: -1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.modal.open {
+    opacity: 1;
+    z-index: 999;
+
+    
+}
+.modal-inner{
+background-color: #fff;
+border-radius: 5px;
+box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+padding: 15px 25px;
+text-align: center;
+width: 400px;
+
+}
+.modal-inner h2 {
+    margin: 0;
+  
+}
+.modal-inner p {
+    line-height: 24px;
+    margin: 10px 0;
+
+}
+
+.dsfunki{
+ display: inline-block;
+ 
+ height: 100px;
+}
